@@ -1,7 +1,9 @@
+import pytest
 import asyncio
 import json
 import websockets
 
+@pytest.mark.anyio
 async def test_manifold_stream():
     uri = "ws://127.0.0.1:8765/ws/manifold"
     print(f"[Client] Connecting to Sovereign Manifold at {uri}...")
