@@ -11,11 +11,13 @@ config_version=5
 [application]
 
 config/name="cathedral_engine_full_project"
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="res://scenes/CathedralAvatarDemo.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]
+
+CathedralSceneBootstrap="*res://scripts/CathedralSceneBootstrap.gd"
 
 EventBus="*res://autoload/event_bus.gd"
 SpectralConstants="*res://core/spectral_constants.gd"

@@ -8,7 +8,7 @@
         64
     ],
     "iterations": 50,
-    "total_duration_s": 1.3165497779846191,
-    "average_latency_ms": 26.330995559692383,
+    "total_duration_s": 0.439481258392334,
+    "average_latency_ms": 8.78962516784668,
     "status": "NOMINAL"
 }

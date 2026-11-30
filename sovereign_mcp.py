@@ -1,3 +1,7 @@
+import asyncio
+import json
+from fastapi import FastAPI, WebSocket, WebSocketDisconnect
+
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect
 from pydantic import BaseModel
 import sqlite3
@@ -53,5 +57,4 @@ async def websocket_manifold(websocket: WebSocket):
 
 if __name__ == "__main__":
     import uvicorn
-    import asyncio
     uvicorn.run(app, host="127.0.0.1", port=8765)
