@@ -105,3 +105,4 @@ aurelia9_atlas_strip.png
 .DS_Store
 *.uid
 .cathedral_cache/
+03_godot_client/assets/entropy_map.bin
